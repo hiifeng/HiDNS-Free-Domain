@@ -13,7 +13,7 @@
  
 HiDNS operates as a **Private Domain Name Registry (PDNR)**, providing free subdomain registrations within the HiDNS namespace. The project was initiated by **ifeng in November 2024** as an independent effort to explore a more open and developer-friendly domain namespace.
  
-The name **HiDNS** comes from "Hello DNS" — a simple greeting to developers, creators, and anyone building on the internet. What began as a small experiment has since evolved into a stable platform accepted into the **Public Suffix List (PSL)** in August 2025, enabling broad compatibility across browsers and internet services.
+The name **HiDNS** comes from "Hello DNS" — a simple greeting to developers, creators, and anyone building on the internet. What began as a small experiment has since evolved into a stable platform, with **hidns.co** and **hidns.vip** added to the **Public Suffix List (PSL)** in August 2025, followed by **hidns.cc** in December 2026, enabling broader compatibility across browsers and internet services.
  
 HiDNS is not backed by venture capital and does not operate as a commercial domain registrar. It is maintained as a long-term community infrastructure project focused on **reliability, careful governance, and responsible operation** of a shared namespace.
  
@@ -133,7 +133,7 @@ If you discover abuse within the HiDNS namespace (`hidns.cc`, `hidns.co`, `hidns
 - A brief description of the issue
 - Any supporting evidence (screenshots, logs, timestamps)
  
-📧 Abuse reports: [support@hidoha.net](mailto:support@hidoha.net) or visit [hidoha.net/report-abuse](https://www.hidoha.net/report-abuse)
+📧 Abuse reports: [abuse@hidoha.net](mailto:abuse@hidoha.net) or visit [hidoha.net/report-abuse](https://www.hidoha.net/report-abuse)
  
 > Submitting false or malicious abuse reports may result in your report being ignored.
  
